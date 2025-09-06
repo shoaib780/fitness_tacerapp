@@ -1,0 +1,2113 @@
+Folder PATH listing for volume New Volume
+Volume serial number is B6BA-AA8B
+D:.
+³   .firebaserc
+³   .flutter-plugins-dependencies
+³   .gitignore
+³   .metadata
+³   analysis_options.yaml
+³   firebase.json
+³   firestore.indexes.json
+³   fitness_tracer_app.iml
+³   project_tree.txt
+³   pubspec.lock
+³   pubspec.yaml
+³   README.md
+³   y
+³   
+ÃÄÄÄ.dart_tool
+³   ³   package_config.json
+³   ³   package_config_subset
+³   ³   package_graph.json
+³   ³   version
+³   ³   
+³   ÃÄÄÄchrome-device
+³   ³   ÀÄÄÄDefault
+³   ³       ³   Account Web Data
+³   ³       ³   Account Web Data-journal
+³   ³       ³   Affiliation Database
+³   ³       ³   Affiliation Database-journal
+³   ³       ³   BookmarkMergedSurfaceOrdering
+³   ³       ³   BrowsingTopicsSiteData
+³   ³       ³   BrowsingTopicsSiteData-journal
+³   ³       ³   BrowsingTopicsState
+³   ³       ³   DIPS
+³   ³       ³   Favicons
+³   ³       ³   Favicons-journal
+³   ³       ³   heavy_ad_intervention_opt_out.db
+³   ³       ³   heavy_ad_intervention_opt_out.db-journal
+³   ³       ³   History
+³   ³       ³   History-journal
+³   ³       ³   LOCK
+³   ³       ³   LOG
+³   ³       ³   Login Data
+³   ³       ³   Login Data For Account
+³   ³       ³   Login Data For Account-journal
+³   ³       ³   Login Data-journal
+³   ³       ³   Network Action Predictor
+³   ³       ³   Network Action Predictor-journal
+³   ³       ³   Preferences
+³   ³       ³   PreferredApps
+³   ³       ³   README
+³   ³       ³   Secure Preferences
+³   ³       ³   ServerCertificate
+³   ³       ³   ServerCertificate-journal
+³   ³       ³   SharedStorage
+³   ³       ³   Shortcuts
+³   ³       ³   Shortcuts-journal
+³   ³       ³   Top Sites
+³   ³       ³   Top Sites-journal
+³   ³       ³   trusted_vault.pb
+³   ³       ³   Web Data
+³   ³       ³   Web Data-journal
+³   ³       ³   
+³   ³       ÃÄÄÄAutofillStrikeDatabase
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄblob_storage
+³   ³       ³   ÀÄÄÄ96169431-482b-475b-8539-f4650f8d9efd
+³   ³       ÃÄÄÄBudgetDatabase
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄchrome_cart_db
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄClientCertificates
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄcommerce_subscription_db
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄdiscounts_db
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄdiscount_infos_db
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄDownload Service
+³   ³       ³   ÃÄÄÄEntryDB
+³   ³       ³   ³       LOCK
+³   ³       ³   ³       LOG
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄFiles
+³   ³       ÃÄÄÄExtension Rules
+³   ³       ³       000003.log
+³   ³       ³       CURRENT
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       MANIFEST-000001
+³   ³       ³       
+³   ³       ÃÄÄÄExtension Scripts
+³   ³       ³       000003.log
+³   ³       ³       CURRENT
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       MANIFEST-000001
+³   ³       ³       
+³   ³       ÃÄÄÄExtension State
+³   ³       ³       000003.log
+³   ³       ³       CURRENT
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       MANIFEST-000001
+³   ³       ³       
+³   ³       ÃÄÄÄFeature Engagement Tracker
+³   ³       ³   ÃÄÄÄAvailabilityDB
+³   ³       ³   ³       LOCK
+³   ³       ³   ³       LOG
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄEventDB
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           
+³   ³       ÃÄÄÄGCM Store
+³   ³       ³   ³   000003.log
+³   ³       ³   ³   CURRENT
+³   ³       ³   ³   LOCK
+³   ³       ³   ³   LOG
+³   ³       ³   ³   MANIFEST-000001
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄEncryption
+³   ³       ³           000003.log
+³   ³       ³           CURRENT
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           MANIFEST-000001
+³   ³       ³           
+³   ³       ÃÄÄÄIndexedDB
+³   ³       ³   ÀÄÄÄhttp_localhost_59828.indexeddb.leveldb
+³   ³       ³           000004.log
+³   ³       ³           000005.ldb
+³   ³       ³           CURRENT
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           MANIFEST-000001
+³   ³       ³           
+³   ³       ÃÄÄÄLocal Storage
+³   ³       ³   ÀÄÄÄleveldb
+³   ³       ³           000003.log
+³   ³       ³           CURRENT
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           MANIFEST-000001
+³   ³       ³           
+³   ³       ÃÄÄÄNetwork
+³   ³       ³       Cookies
+³   ³       ³       Cookies-journal
+³   ³       ³       Network Persistent State
+³   ³       ³       NetworkDataMigrated
+³   ³       ³       Reporting and NEL
+³   ³       ³       Reporting and NEL-journal
+³   ³       ³       TransportSecurity
+³   ³       ³       Trust Tokens
+³   ³       ³       Trust Tokens-journal
+³   ³       ³       
+³   ³       ÃÄÄÄoptimization_guide_hint_cache_store
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄparcel_tracking_db
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄPersistentOriginTrials
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       
+³   ³       ÃÄÄÄSafe Browsing Network
+³   ³       ³       NetworkDataMigrated
+³   ³       ³       Safe Browsing Cookies
+³   ³       ³       Safe Browsing Cookies-journal
+³   ³       ³       
+³   ³       ÃÄÄÄSegmentation Platform
+³   ³       ³   ÃÄÄÄSegmentInfoDB
+³   ³       ³   ³       LOCK
+³   ³       ³   ³       LOG
+³   ³       ³   ³       
+³   ³       ³   ÃÄÄÄSignalDB
+³   ³       ³   ³       LOCK
+³   ³       ³   ³       LOG
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄSignalStorageConfigDB
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           
+³   ³       ÃÄÄÄService Worker
+³   ³       ³   ÃÄÄÄDatabase
+³   ³       ³   ³       000003.log
+³   ³       ³   ³       CURRENT
+³   ³       ³   ³       LOCK
+³   ³       ³   ³       LOG
+³   ³       ³   ³       MANIFEST-000001
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄScriptCache
+³   ³       ³       ³   2cc80dabc69f58b6_0
+³   ³       ³       ³   4cb013792b196a35_0
+³   ³       ³       ³   f1cdccba37924bda_0
+³   ³       ³       ³   f1cdccba37924bda_1
+³   ³       ³       ³   index
+³   ³       ³       ³   
+³   ³       ³       ÀÄÄÄindex-dir
+³   ³       ³               the-real-index
+³   ³       ³               
+³   ³       ÃÄÄÄSession Storage
+³   ³       ³       000003.log
+³   ³       ³       CURRENT
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       MANIFEST-000001
+³   ³       ³       
+³   ³       ÃÄÄÄSessions
+³   ³       ³       Session_13400868562809927
+³   ³       ³       Tabs_13400868656552663
+³   ³       ³       
+³   ³       ÃÄÄÄShared Dictionary
+³   ³       ³   ³   db
+³   ³       ³   ³   db-journal
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄcache
+³   ³       ³       ³   index
+³   ³       ³       ³   
+³   ³       ³       ÀÄÄÄindex-dir
+³   ³       ³               the-real-index
+³   ³       ³               
+³   ³       ÃÄÄÄshared_proto_db
+³   ³       ³   ³   000003.log
+³   ³       ³   ³   CURRENT
+³   ³       ³   ³   LOCK
+³   ³       ³   ³   LOG
+³   ³       ³   ³   MANIFEST-000001
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄmetadata
+³   ³       ³           000003.log
+³   ³       ³           CURRENT
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           MANIFEST-000001
+³   ³       ³           
+³   ³       ÃÄÄÄSite Characteristics Database
+³   ³       ³       000003.log
+³   ³       ³       CURRENT
+³   ³       ³       LOCK
+³   ³       ³       LOG
+³   ³       ³       MANIFEST-000001
+³   ³       ³       
+³   ³       ÃÄÄÄSync Data
+³   ³       ³   ÀÄÄÄLevelDB
+³   ³       ³           000003.log
+³   ³       ³           CURRENT
+³   ³       ³           LOCK
+³   ³       ³           LOG
+³   ³       ³           MANIFEST-000001
+³   ³       ³           
+³   ³       ÀÄÄÄWebStorage
+³   ³               QuotaManager
+³   ³               QuotaManager-journal
+³   ³               
+³   ÀÄÄÄdartpad
+³           web_plugin_registrant.dart
+³           
+ÃÄÄÄ.idea
+³   ³   .gitignore
+³   ³   misc.xml
+³   ³   modules.xml
+³   ³   workspace.xml
+³   ³   
+³   ÃÄÄÄcaches
+³   ³       deviceStreaming.xml
+³   ³       
+³   ÃÄÄÄlibraries
+³   ³       Dart_Packages.xml
+³   ³       Dart_SDK.xml
+³   ³       Flutter_Plugins.xml
+³   ³       KotlinJavaRuntime.xml
+³   ³       
+³   ÀÄÄÄrunConfigurations
+³           main_dart.xml
+³           
+ÃÄÄÄandroid
+³   ³   .gitignore
+³   ³   build.gradle.kts
+³   ³   fitness_tracer_app_android.iml
+³   ³   gradle.properties
+³   ³   gradlew
+³   ³   gradlew.bat
+³   ³   local.properties
+³   ³   settings.gradle.kts
+³   ³   
+³   ÃÄÄÄ.gradle
+³   ³   ÃÄÄÄ8.12
+³   ³   ³   ³   gc.properties
+³   ³   ³   ³   
+³   ³   ³   ÃÄÄÄchecksums
+³   ³   ³   ³       checksums.lock
+³   ³   ³   ³       md5-checksums.bin
+³   ³   ³   ³       sha1-checksums.bin
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄexecutionHistory
+³   ³   ³   ³       executionHistory.bin
+³   ³   ³   ³       executionHistory.lock
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄexpanded
+³   ³   ³   ÃÄÄÄfileChanges
+³   ³   ³   ³       last-build.bin
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄfileHashes
+³   ³   ³   ³       fileHashes.bin
+³   ³   ³   ³       fileHashes.lock
+³   ³   ³   ³       resourceHashesCache.bin
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄvcsMetadata
+³   ³   ÃÄÄÄbuildOutputCleanup
+³   ³   ³       buildOutputCleanup.lock
+³   ³   ³       cache.properties
+³   ³   ³       outputFiles.bin
+³   ³   ³       
+³   ³   ÃÄÄÄnoVersion
+³   ³   ³       buildLogic.lock
+³   ³   ³       
+³   ³   ÀÄÄÄvcs-1
+³   ³           gc.properties
+³   ³           
+³   ÃÄÄÄapp
+³   ³   ³   build.gradle.kts
+³   ³   ³   google-services.json
+³   ³   ³   
+³   ³   ÀÄÄÄsrc
+³   ³       ÃÄÄÄdebug
+³   ³       ³       AndroidManifest.xml
+³   ³       ³       
+³   ³       ÃÄÄÄmain
+³   ³       ³   ³   AndroidManifest.xml
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄjava
+³   ³       ³   ³   ÀÄÄÄio
+³   ³       ³   ³       ÀÄÄÄflutter
+³   ³       ³   ³           ÀÄÄÄplugins
+³   ³       ³   ³                   GeneratedPluginRegistrant.java
+³   ³       ³   ³                   
+³   ³       ³   ÃÄÄÄkotlin
+³   ³       ³   ³   ÀÄÄÄcom
+³   ³       ³   ³       ÀÄÄÄexample
+³   ³       ³   ³           ÀÄÄÄfitness_tracer_app
+³   ³       ³   ³                   MainActivity.kt
+³   ³       ³   ³                   
+³   ³       ³   ÀÄÄÄres
+³   ³       ³       ÃÄÄÄdrawable
+³   ³       ³       ³       launch_background.xml
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄdrawable-v21
+³   ³       ³       ³       launch_background.xml
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-hdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-mdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xxhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄmipmap-xxxhdpi
+³   ³       ³       ³       ic_launcher.png
+³   ³       ³       ³       
+³   ³       ³       ÃÄÄÄvalues
+³   ³       ³       ³       styles.xml
+³   ³       ³       ³       
+³   ³       ³       ÀÄÄÄvalues-night
+³   ³       ³               styles.xml
+³   ³       ³               
+³   ³       ÀÄÄÄprofile
+³   ³               AndroidManifest.xml
+³   ³               
+³   ÃÄÄÄbuild
+³   ³   ÀÄÄÄreports
+³   ³       ÀÄÄÄproblems
+³   ³               problems-report.html
+³   ³               
+³   ÀÄÄÄgradle
+³       ÀÄÄÄwrapper
+³               gradle-wrapper.jar
+³               gradle-wrapper.properties
+³               
+ÃÄÄÄbuild
+³   ³   84cf98a6bcbb81a03c6fd66754a0e5d3.cache.dill.track.dill
+³   ³   last_build_run.json
+³   ³   
+³   ÃÄÄÄ5d283b892320e16e7687ac733a36b6f4
+³   ³       gen_dart_plugin_registrant.stamp
+³   ³       gen_localizations.stamp
+³   ³       _composite.stamp
+³   ³       
+³   ÀÄÄÄflutter_assets
+³       ³   AssetManifest.bin
+³       ³   AssetManifest.bin.json
+³       ³   AssetManifest.json
+³       ³   FontManifest.json
+³       ³   NOTICES
+³       ³   
+³       ÃÄÄÄfonts
+³       ³       MaterialIcons-Regular.otf
+³       ³       
+³       ÃÄÄÄpackages
+³       ³   ÃÄÄÄcupertino_icons
+³       ³   ³   ÀÄÄÄassets
+³       ³   ³           CupertinoIcons.ttf
+³       ³   ³           
+³       ³   ÀÄÄÄfont_awesome_flutter
+³       ³       ÀÄÄÄlib
+³       ³           ÀÄÄÄfonts
+³       ³                   fa-brands-400.ttf
+³       ³                   fa-regular-400.ttf
+³       ³                   fa-solid-900.ttf
+³       ³                   
+³       ÀÄÄÄshaders
+³               ink_sparkle.frag
+³               
+ÃÄÄÄios
+³   ³   .gitignore
+³   ³   
+³   ÃÄÄÄFlutter
+³   ³   ³   AppFrameworkInfo.plist
+³   ³   ³   Debug.xcconfig
+³   ³   ³   flutter_export_environment.sh
+³   ³   ³   Generated.xcconfig
+³   ³   ³   Release.xcconfig
+³   ³   ³   
+³   ³   ÀÄÄÄephemeral
+³   ³           flutter_lldbinit
+³   ³           flutter_lldb_helper.py
+³   ³           
+³   ÃÄÄÄRunner
+³   ³   ³   AppDelegate.swift
+³   ³   ³   GeneratedPluginRegistrant.h
+³   ³   ³   GeneratedPluginRegistrant.m
+³   ³   ³   Info.plist
+³   ³   ³   Runner-Bridging-Header.h
+³   ³   ³   
+³   ³   ÃÄÄÄAssets.xcassets
+³   ³   ³   ÃÄÄÄAppIcon.appiconset
+³   ³   ³   ³       Contents.json
+³   ³   ³   ³       Icon-App-1024x1024@1x.png
+³   ³   ³   ³       Icon-App-20x20@1x.png
+³   ³   ³   ³       Icon-App-20x20@2x.png
+³   ³   ³   ³       Icon-App-20x20@3x.png
+³   ³   ³   ³       Icon-App-29x29@1x.png
+³   ³   ³   ³       Icon-App-29x29@2x.png
+³   ³   ³   ³       Icon-App-29x29@3x.png
+³   ³   ³   ³       Icon-App-40x40@1x.png
+³   ³   ³   ³       Icon-App-40x40@2x.png
+³   ³   ³   ³       Icon-App-40x40@3x.png
+³   ³   ³   ³       Icon-App-60x60@2x.png
+³   ³   ³   ³       Icon-App-60x60@3x.png
+³   ³   ³   ³       Icon-App-76x76@1x.png
+³   ³   ³   ³       Icon-App-76x76@2x.png
+³   ³   ³   ³       Icon-App-83.5x83.5@2x.png
+³   ³   ³   ³       
+³   ³   ³   ÀÄÄÄLaunchImage.imageset
+³   ³   ³           Contents.json
+³   ³   ³           LaunchImage.png
+³   ³   ³           LaunchImage@2x.png
+³   ³   ³           LaunchImage@3x.png
+³   ³   ³           README.md
+³   ³   ³           
+³   ³   ÀÄÄÄBase.lproj
+³   ³           LaunchScreen.storyboard
+³   ³           Main.storyboard
+³   ³           
+³   ÃÄÄÄRunner.xcodeproj
+³   ³   ³   project.pbxproj
+³   ³   ³   
+³   ³   ÃÄÄÄproject.xcworkspace
+³   ³   ³   ³   contents.xcworkspacedata
+³   ³   ³   ³   
+³   ³   ³   ÀÄÄÄxcshareddata
+³   ³   ³           IDEWorkspaceChecks.plist
+³   ³   ³           WorkspaceSettings.xcsettings
+³   ³   ³           
+³   ³   ÀÄÄÄxcshareddata
+³   ³       ÀÄÄÄxcschemes
+³   ³               Runner.xcscheme
+³   ³               
+³   ÃÄÄÄRunner.xcworkspace
+³   ³   ³   contents.xcworkspacedata
+³   ³   ³   
+³   ³   ÀÄÄÄxcshareddata
+³   ³           IDEWorkspaceChecks.plist
+³   ³           WorkspaceSettings.xcsettings
+³   ³           
+³   ÀÄÄÄRunnerTests
+³           RunnerTests.swift
+³           
+ÃÄÄÄlib
+³   ³   app.dart
+³   ³   firebase_options.dart
+³   ³   main.dart
+³   ³   
+³   ÃÄÄÄ widgets
+³   ³       activity_tile.dart
+³   ³       stat_ring.dart
+³   ³       weekly_chart.dart
+³   ³       
+³   ÃÄÄÄcore
+³   ³   ÃÄÄÄconstants
+³   ³   ³       app_constants.dart
+³   ³   ³       
+³   ³   ÃÄÄÄtheme
+³   ³   ³       app_theme.dart
+³   ³   ³       
+³   ³   ÀÄÄÄutils
+³   ³           date_utils.dart
+³   ³           
+³   ÃÄÄÄdata
+³   ³   ÃÄÄÄmodels
+³   ³   ³       activity.dart
+³   ³   ³       goal.dart
+³   ³   ³       
+³   ³   ÃÄÄÄrepositories
+³   ³   ³       activity_repository.dart
+³   ³   ³       goal_repository.dart
+³   ³   ³       
+³   ³   ÀÄÄÄservices
+³   ³           auth_service.dart
+³   ³           notification_service.dart
+³   ³           
+³   ÃÄÄÄproviders
+³   ³       activity_provider.dart
+³   ³       dashboard_provider.dart
+³   ³       goal_provider.dart
+³   ³       
+³   ÀÄÄÄui
+³       ÀÄÄÄpages
+³               dashboard_page.dart
+³               goals_page.dart
+³               log_activity_page.dart
+³               splash_page.dart
+³               
+ÃÄÄÄlinux
+³   ³   .gitignore
+³   ³   CMakeLists.txt
+³   ³   
+³   ÃÄÄÄflutter
+³   ³   ³   CMakeLists.txt
+³   ³   ³   generated_plugins.cmake
+³   ³   ³   generated_plugin_registrant.cc
+³   ³   ³   generated_plugin_registrant.h
+³   ³   ³   
+³   ³   ÀÄÄÄephemeral
+³   ³       ÀÄÄÄ.plugin_symlinks
+³   ³           ÃÄÄÄflutter_local_notifications_linux
+³   ³           ³   ³   CHANGELOG.md
+³   ³           ³   ³   LICENSE
+³   ³           ³   ³   pubspec.yaml
+³   ³           ³   ³   README.md
+³   ³           ³   ³   
+³   ³           ³   ÃÄÄÄlib
+³   ³           ³   ³   ³   flutter_local_notifications_linux.dart
+³   ³           ³   ³   ³   
+³   ³           ³   ³   ÀÄÄÄsrc
+³   ³           ³   ³       ³   dbus_wrapper.dart
+³   ³           ³   ³       ³   file_system.dart
+³   ³           ³   ³       ³   flutter_local_notifications.dart
+³   ³           ³   ³       ³   flutter_local_notifications_platform_linux.dart
+³   ³           ³   ³       ³   flutter_local_notifications_stub.dart
+³   ³           ³   ³       ³   helpers.dart
+³   ³           ³   ³       ³   notifications_manager.dart
+³   ³           ³   ³       ³   notification_info.dart
+³   ³           ³   ³       ³   platform_info.dart
+³   ³           ³   ³       ³   posix.dart
+³   ³           ³   ³       ³   storage.dart
+³   ³           ³   ³       ³   
+³   ³           ³   ³       ÀÄÄÄmodel
+³   ³           ³   ³               capabilities.dart
+³   ³           ³   ³               enums.dart
+³   ³           ³   ³               hint.dart
+³   ³           ³   ³               icon.dart
+³   ³           ³   ³               initialization_settings.dart
+³   ³           ³   ³               location.dart
+³   ³           ³   ³               notification_details.dart
+³   ³           ³   ³               sound.dart
+³   ³           ³   ³               timeout.dart
+³   ³           ³   ³               
+³   ³           ³   ÀÄÄÄtest
+³   ³           ³           notifications_manager_test.dart
+³   ³           ³           notifications_manager_test.mocks.dart
+³   ³           ³           posix_test.dart
+³   ³           ³           storage_test.dart
+³   ³           ³           storage_test.mocks.dart
+³   ³           ³           
+³   ³           ÃÄÄÄpath_provider_linux
+³   ³           ³   ³   AUTHORS
+³   ³           ³   ³   CHANGELOG.md
+³   ³           ³   ³   LICENSE
+³   ³           ³   ³   pubspec.yaml
+³   ³           ³   ³   README.md
+³   ³           ³   ³   
+³   ³           ³   ÃÄÄÄexample
+³   ³           ³   ³   ³   pubspec.yaml
+³   ³           ³   ³   ³   README.md
+³   ³           ³   ³   ³   
+³   ³           ³   ³   ÃÄÄÄintegration_test
+³   ³           ³   ³   ³       path_provider_test.dart
+³   ³           ³   ³   ³       
+³   ³           ³   ³   ÃÄÄÄlib
+³   ³           ³   ³   ³       main.dart
+³   ³           ³   ³   ³       
+³   ³           ³   ³   ÃÄÄÄlinux
+³   ³           ³   ³   ³   ³   CMakeLists.txt
+³   ³           ³   ³   ³   ³   main.cc
+³   ³           ³   ³   ³   ³   my_application.cc
+³   ³           ³   ³   ³   ³   my_application.h
+³   ³           ³   ³   ³   ³   
+³   ³           ³   ³   ³   ÀÄÄÄflutter
+³   ³           ³   ³   ³           CMakeLists.txt
+³   ³           ³   ³   ³           generated_plugins.cmake
+³   ³           ³   ³   ³           
+³   ³           ³   ³   ÀÄÄÄtest_driver
+³   ³           ³   ³           integration_test.dart
+³   ³           ³   ³           
+³   ³           ³   ÃÄÄÄlib
+³   ³           ³   ³   ³   path_provider_linux.dart
+³   ³           ³   ³   ³   
+³   ³           ³   ³   ÀÄÄÄsrc
+³   ³           ³   ³           get_application_id.dart
+³   ³           ³   ³           get_application_id_real.dart
+³   ³           ³   ³           get_application_id_stub.dart
+³   ³           ³   ³           path_provider_linux.dart
+³   ³           ³   ³           
+³   ³           ³   ÀÄÄÄtest
+³   ³           ³           get_application_id_test.dart
+³   ³           ³           path_provider_linux_test.dart
+³   ³           ³           
+³   ³           ÀÄÄÄshared_preferences_linux
+³   ³               ³   AUTHORS
+³   ³               ³   CHANGELOG.md
+³   ³               ³   LICENSE
+³   ³               ³   pubspec.yaml
+³   ³               ³   README.md
+³   ³               ³   
+³   ³               ÃÄÄÄexample
+³   ³               ³   ³   pubspec.yaml
+³   ³               ³   ³   README.md
+³   ³               ³   ³   
+³   ³               ³   ÃÄÄÄintegration_test
+³   ³               ³   ³       shared_preferences_test.dart
+³   ³               ³   ³       
+³   ³               ³   ÃÄÄÄlib
+³   ³               ³   ³       main.dart
+³   ³               ³   ³       
+³   ³               ³   ÃÄÄÄlinux
+³   ³               ³   ³   ³   CMakeLists.txt
+³   ³               ³   ³   ³   main.cc
+³   ³               ³   ³   ³   my_application.cc
+³   ³               ³   ³   ³   my_application.h
+³   ³               ³   ³   ³   
+³   ³               ³   ³   ÀÄÄÄflutter
+³   ³               ³   ³           CMakeLists.txt
+³   ³               ³   ³           generated_plugins.cmake
+³   ³               ³   ³           
+³   ³               ³   ÀÄÄÄtest_driver
+³   ³               ³           integration_test.dart
+³   ³               ³           
+³   ³               ÃÄÄÄlib
+³   ³               ³       shared_preferences_linux.dart
+³   ³               ³       
+³   ³               ÀÄÄÄtest
+³   ³                       fake_path_provider_linux.dart
+³   ³                       legacy_shared_preferences_linux_test.dart
+³   ³                       shared_preferences_linux_async_test.dart
+³   ³                       
+³   ÀÄÄÄrunner
+³           CMakeLists.txt
+³           main.cc
+³           my_application.cc
+³           my_application.h
+³           
+ÃÄÄÄmacos
+³   ³   .gitignore
+³   ³   
+³   ÃÄÄÄFlutter
+³   ³   ³   Flutter-Debug.xcconfig
+³   ³   ³   Flutter-Release.xcconfig
+³   ³   ³   GeneratedPluginRegistrant.swift
+³   ³   ³   
+³   ³   ÀÄÄÄephemeral
+³   ³           Flutter-Generated.xcconfig
+³   ³           flutter_export_environment.sh
+³   ³           
+³   ÃÄÄÄRunner
+³   ³   ³   AppDelegate.swift
+³   ³   ³   DebugProfile.entitlements
+³   ³   ³   Info.plist
+³   ³   ³   MainFlutterWindow.swift
+³   ³   ³   Release.entitlements
+³   ³   ³   
+³   ³   ÃÄÄÄAssets.xcassets
+³   ³   ³   ÀÄÄÄAppIcon.appiconset
+³   ³   ³           app_icon_1024.png
+³   ³   ³           app_icon_128.png
+³   ³   ³           app_icon_16.png
+³   ³   ³           app_icon_256.png
+³   ³   ³           app_icon_32.png
+³   ³   ³           app_icon_512.png
+³   ³   ³           app_icon_64.png
+³   ³   ³           Contents.json
+³   ³   ³           
+³   ³   ÃÄÄÄBase.lproj
+³   ³   ³       MainMenu.xib
+³   ³   ³       
+³   ³   ÀÄÄÄConfigs
+³   ³           AppInfo.xcconfig
+³   ³           Debug.xcconfig
+³   ³           Release.xcconfig
+³   ³           Warnings.xcconfig
+³   ³           
+³   ÃÄÄÄRunner.xcodeproj
+³   ³   ³   project.pbxproj
+³   ³   ³   
+³   ³   ÃÄÄÄproject.xcworkspace
+³   ³   ³   ÀÄÄÄxcshareddata
+³   ³   ³           IDEWorkspaceChecks.plist
+³   ³   ³           
+³   ³   ÀÄÄÄxcshareddata
+³   ³       ÀÄÄÄxcschemes
+³   ³               Runner.xcscheme
+³   ³               
+³   ÃÄÄÄRunner.xcworkspace
+³   ³   ³   contents.xcworkspacedata
+³   ³   ³   
+³   ³   ÀÄÄÄxcshareddata
+³   ³           IDEWorkspaceChecks.plist
+³   ³           
+³   ÀÄÄÄRunnerTests
+³           RunnerTests.swift
+³           
+ÃÄÄÄtest
+³       widget_test.dart
+³       
+ÃÄÄÄweb
+³   ³   favicon.png
+³   ³   index.html
+³   ³   manifest.json
+³   ³   
+³   ÀÄÄÄicons
+³           Icon-192.png
+³           Icon-512.png
+³           Icon-maskable-192.png
+³           Icon-maskable-512.png
+³           
+ÀÄÄÄwindows
+    ³   .gitignore
+    ³   CMakeLists.txt
+    ³   
+    ÃÄÄÄflutter
+    ³   ³   CMakeLists.txt
+    ³   ³   generated_plugins.cmake
+    ³   ³   generated_plugin_registrant.cc
+    ³   ³   generated_plugin_registrant.h
+    ³   ³   
+    ³   ÀÄÄÄephemeral
+    ³       ÀÄÄÄ.plugin_symlinks
+    ³           ÃÄÄÄcloud_firestore
+    ³           ³   ³   CHANGELOG.md
+    ³           ³   ³   LICENSE
+    ³           ³   ³   pubspec.yaml
+    ³           ³   ³   README.md
+    ³           ³   ³   
+    ³           ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   build.gradle
+    ³           ³   ³   ³   local-config.gradle
+    ³           ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   user-agent.gradle
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³       ÀÄÄÄmain
+    ³           ³   ³           ³   AndroidManifest.xml
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄjava
+    ³           ³   ³               ÀÄÄÄio
+    ³           ³   ³                   ÀÄÄÄflutter
+    ³           ³   ³                       ÀÄÄÄplugins
+    ³           ³   ³                           ÀÄÄÄfirebase
+    ³           ³   ³                               ÀÄÄÄfirestore
+    ³           ³   ³                                   ³   FlutterFirebaseFirestoreException.java
+    ³           ³   ³                                   ³   FlutterFirebaseFirestoreExtension.java
+    ³           ³   ³                                   ³   FlutterFirebaseFirestoreMessageCodec.java
+    ³           ³   ³                                   ³   FlutterFirebaseFirestorePlugin.java
+    ³           ³   ³                                   ³   FlutterFirebaseFirestoreRegistrar.java
+    ³           ³   ³                                   ³   FlutterFirebaseFirestoreTransactionResult.java
+    ³           ³   ³                                   ³   GeneratedAndroidFirebaseFirestore.java
+    ³           ³   ³                                   ³   
+    ³           ³   ³                                   ÃÄÄÄstreamhandler
+    ³           ³   ³                                   ³       DocumentSnapshotsStreamHandler.java
+    ³           ³   ³                                   ³       LoadBundleStreamHandler.java
+    ³           ³   ³                                   ³       OnTransactionResultListener.java
+    ³           ³   ³                                   ³       QuerySnapshotsStreamHandler.java
+    ³           ³   ³                                   ³       SnapshotsInSyncStreamHandler.java
+    ³           ³   ³                                   ³       TransactionStreamHandler.java
+    ³           ³   ³                                   ³       
+    ³           ³   ³                                   ÀÄÄÄutils
+    ³           ³   ³                                           ExceptionConverter.java
+    ³           ³   ³                                           PigeonParser.java
+    ³           ³   ³                                           ServerTimestampBehaviorConverter.java
+    ³           ³   ³                                           
+    ³           ³   ÃÄÄÄdartpad
+    ³           ³   ³   ³   dartpad_metadata.yaml
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄlib
+    ³           ³   ³           main.dart
+    ³           ³   ³           
+    ³           ³   ÃÄÄÄexample
+    ³           ³   ³   ³   analysis_options.yaml
+    ³           ³   ³   ³   firebase.json
+    ³           ³   ³   ³   pubspec.yaml
+    ³           ³   ³   ³   README.md
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   gradle.properties
+    ³           ³   ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄapp
+    ³           ³   ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   ³   google-services.json
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÀÄÄÄsrc
+    ³           ³   ³   ³   ³       ÃÄÄÄdebug
+    ³           ³   ³   ³   ³       ³       AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³       
+    ³           ³   ³   ³   ³       ÃÄÄÄmain
+    ³           ³   ³   ³   ³       ³   ³   AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³   ³   
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄjava
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄkotlin
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ³               ÀÄÄÄfirebase
+    ³           ³   ³   ³   ³       ³   ³                   ÀÄÄÄfirestore
+    ³           ³   ³   ³   ³       ³   ³                       ÀÄÄÄexample
+    ³           ³   ³   ³   ³       ³   ³                               MainActivity.kt
+    ³           ³   ³   ³   ³       ³   ³                               
+    ³           ³   ³   ³   ³       ³   ÀÄÄÄres
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable-v21
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-hdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-mdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄvalues
+    ³           ³   ³   ³   ³       ³       ³       styles.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÀÄÄÄvalues-night
+    ³           ³   ³   ³   ³       ³               styles.xml
+    ³           ³   ³   ³   ³       ³               
+    ³           ³   ³   ³   ³       ÀÄÄÄprofile
+    ³           ³   ³   ³   ³               AndroidManifest.xml
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄgradle
+    ³           ³   ³   ³       ÀÄÄÄwrapper
+    ³           ³   ³   ³               gradle-wrapper.properties
+    ³           ³   ³   ³               
+    ³           ³   ³   ÃÄÄÄintegration_test
+    ³           ³   ³   ³       collection_reference_e2e.dart
+    ³           ³   ³   ³       document_change_e2e.dart
+    ³           ³   ³   ³       document_reference_e2e.dart
+    ³           ³   ³   ³       e2e_test.dart
+    ³           ³   ³   ³       field_value_e2e.dart
+    ³           ³   ³   ³       firebase_options.dart
+    ³           ³   ³   ³       firebase_options_secondary.dart
+    ³           ³   ³   ³       geo_point_e2e.dart
+    ³           ³   ³   ³       instance_e2e.dart
+    ³           ³   ³   ³       load_bundle_e2e.dart
+    ³           ³   ³   ³       query_e2e.dart
+    ³           ³   ³   ³       second_database.dart
+    ³           ³   ³   ³       settings_e2e.dart
+    ³           ³   ³   ³       snapshot_metadata_e2e.dart
+    ³           ³   ³   ³       timestamp_e2e.dart
+    ³           ³   ³   ³       transaction_e2e.dart
+    ³           ³   ³   ³       vector_value_e2e.dart
+    ³           ³   ³   ³       web_snapshot_listeners.dart
+    ³           ³   ³   ³       write_batch_e2e.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄios
+    ³           ³   ³   ³   ³   firebase_app_id_file.json
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       AppFrameworkInfo.plist
+    ³           ³   ³   ³   ³       Debug.xcconfig
+    ³           ³   ³   ³   ³       Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.swift
+    ³           ³   ³   ³   ³   ³   GoogleService-Info.plist
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   Runner-Bridging-Header.h
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÃÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³   ³       Contents.json
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-1024x1024@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-83.5x83.5@2x.png
+    ³           ³   ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄLaunchImage.imageset
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           LaunchImage.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@2x.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@3x.png
+    ³           ³   ³   ³   ³   ³           README.md
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÀÄÄÄBase.lproj
+    ³           ³   ³   ³   ³           LaunchScreen.storyboard
+    ³           ³   ³   ³   ³           Main.storyboard
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³       ³   WorkspaceSettings.xcsettings
+    ³           ³   ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³       ³   contents.xcworkspacedata
+    ³           ³   ³   ³       ³   
+    ³           ³   ³   ³       ÀÄÄÄxcshareddata
+    ³           ³   ³   ³           ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³           ³   WorkspaceSettings.xcsettings
+    ³           ³   ³   ³           ³   
+    ³           ³   ³   ³           ÀÄÄÄswiftpm
+    ³           ³   ³   ³               ÀÄÄÄconfiguration
+    ³           ³   ³   ÃÄÄÄlib
+    ³           ³   ³   ³       firebase_options.dart
+    ³           ³   ³   ³       main.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   ³   firebase_app_id_file.json
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       Flutter-Debug.xcconfig
+    ³           ³   ³   ³   ³       Flutter-Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.swift
+    ³           ³   ³   ³   ³   ³   DebugProfile.entitlements
+    ³           ³   ³   ³   ³   ³   GoogleService-Info.plist
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   MainFlutterWindow.swift
+    ³           ³   ³   ³   ³   ³   Release.entitlements
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³           app_icon_1024.png
+    ³           ³   ³   ³   ³   ³           app_icon_128.png
+    ³           ³   ³   ³   ³   ³           app_icon_16.png
+    ³           ³   ³   ³   ³   ³           app_icon_256.png
+    ³           ³   ³   ³   ³   ³           app_icon_32.png
+    ³           ³   ³   ³   ³   ³           app_icon_512.png
+    ³           ³   ³   ³   ³   ³           app_icon_64.png
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÃÄÄÄBase.lproj
+    ³           ³   ³   ³   ³   ³       MainMenu.xib
+    ³           ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ÀÄÄÄConfigs
+    ³           ³   ³   ³   ³           AppInfo.xcconfig
+    ³           ³   ³   ³   ³           Debug.xcconfig
+    ³           ³   ³   ³   ³           Release.xcconfig
+    ³           ³   ³   ³   ³           Warnings.xcconfig
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ÀÄÄÄRunnerTests
+    ³           ³   ³   ³           RunnerTests.swift
+    ³           ³   ³   ³           
+    ³           ³   ³   ÃÄÄÄtest_driver
+    ³           ³   ³   ³       integration_test.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄweb
+    ³           ³   ³   ³   ³   favicon.png
+    ³           ³   ³   ³   ³   index.html
+    ³           ³   ³   ³   ³   manifest.json
+    ³           ³   ³   ³   ³   wasm_index.html
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÀÄÄÄicons
+    ³           ³   ³   ³           Icon-192.png
+    ³           ³   ³   ³           Icon-512.png
+    ³           ³   ³   ³           Icon-maskable-192.png
+    ³           ³   ³   ³           Icon-maskable-512.png
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄwindows
+    ³           ³   ³       ³   CMakeLists.txt
+    ³           ³   ³       ³   
+    ³           ³   ³       ÃÄÄÄflutter
+    ³           ³   ³       ³       CMakeLists.txt
+    ³           ³   ³       ³       
+    ³           ³   ³       ÀÄÄÄrunner
+    ³           ³   ³           ³   CMakeLists.txt
+    ³           ³   ³           ³   flutter_window.cpp
+    ³           ³   ³           ³   flutter_window.h
+    ³           ³   ³           ³   main.cpp
+    ³           ³   ³           ³   resource.h
+    ³           ³   ³           ³   runner.exe.manifest
+    ³           ³   ³           ³   Runner.rc
+    ³           ³   ³           ³   utils.cpp
+    ³           ³   ³           ³   utils.h
+    ³           ³   ³           ³   win32_window.cpp
+    ³           ³   ³           ³   win32_window.h
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄresources
+    ³           ³   ³                   app_icon.ico
+    ³           ³   ³                   
+    ³           ³   ÃÄÄÄios
+    ³           ³   ³   ³   cloud_firestore.podspec
+    ³           ³   ³   ³   generated_firebase_sdk_version.txt
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄcloud_firestore
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄcloud_firestore
+    ³           ³   ³               ³   FirestoreMessages.g.m
+    ³           ³   ³               ³   FirestorePigeonParser.m
+    ³           ³   ³               ³   FLTDocumentSnapshotStreamHandler.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreExtension.m
+    ³           ³   ³               ³   FLTFirebaseFirestorePlugin.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreReader.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreUtils.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreWriter.m
+    ³           ³   ³               ³   FLTLoadBundleStreamHandler.m
+    ³           ³   ³               ³   FLTQuerySnapshotStreamHandler.m
+    ³           ³   ³               ³   FLTSnapshotsInSyncStreamHandler.m
+    ³           ³   ³               ³   FLTTransactionStreamHandler.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ÀÄÄÄcloud_firestore
+    ³           ³   ³               ³       ÃÄÄÄPrivate
+    ³           ³   ³               ³       ³       FirestorePigeonParser.h
+    ³           ³   ³               ³       ³       FLTDocumentSnapshotStreamHandler.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreExtension.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreReader.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreUtils.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreWriter.h
+    ³           ³   ³               ³       ³       FLTLoadBundleStreamHandler.h
+    ³           ³   ³               ³       ³       FLTQuerySnapshotStreamHandler.h
+    ³           ³   ³               ³       ³       FLTSnapshotsInSyncStreamHandler.h
+    ³           ³   ³               ³       ³       FLTTransactionStreamHandler.h
+    ³           ³   ³               ³       ³       
+    ³           ³   ³               ³       ÀÄÄÄPublic
+    ³           ³   ³               ³               CustomPigeonHeaderFirestore.h
+    ³           ³   ³               ³               FirestoreMessages.g.h
+    ³           ³   ³               ³               FLTFirebaseFirestorePlugin.h
+    ³           ³   ³               ³               
+    ³           ³   ³               ÀÄÄÄResources
+    ³           ³   ÃÄÄÄlib
+    ³           ³   ³   ³   cloud_firestore.dart
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³       ³   aggregate_query.dart
+    ³           ³   ³       ³   aggregate_query_snapshot.dart
+    ³           ³   ³       ³   collection_reference.dart
+    ³           ³   ³       ³   document_change.dart
+    ³           ³   ³       ³   document_reference.dart
+    ³           ³   ³       ³   document_snapshot.dart
+    ³           ³   ³       ³   field_value.dart
+    ³           ³   ³       ³   filters.dart
+    ³           ³   ³       ³   firestore.dart
+    ³           ³   ³       ³   load_bundle_task.dart
+    ³           ³   ³       ³   load_bundle_task_snapshot.dart
+    ³           ³   ³       ³   persistent_cache_index_manager.dart
+    ³           ³   ³       ³   query.dart
+    ³           ³   ³       ³   query_document_snapshot.dart
+    ³           ³   ³       ³   query_snapshot.dart
+    ³           ³   ³       ³   snapshot_metadata.dart
+    ³           ³   ³       ³   transaction.dart
+    ³           ³   ³       ³   write_batch.dart
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄutils
+    ³           ³   ³               codec_utility.dart
+    ³           ³   ³               
+    ³           ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   cloud_firestore.podspec
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄcloud_firestore
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄcloud_firestore
+    ³           ³   ³               ³   FirestoreMessages.g.m
+    ³           ³   ³               ³   FirestorePigeonParser.m
+    ³           ³   ³               ³   FLTDocumentSnapshotStreamHandler.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreExtension.m
+    ³           ³   ³               ³   FLTFirebaseFirestorePlugin.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreReader.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreUtils.m
+    ³           ³   ³               ³   FLTFirebaseFirestoreWriter.m
+    ³           ³   ³               ³   FLTLoadBundleStreamHandler.m
+    ³           ³   ³               ³   FLTQuerySnapshotStreamHandler.m
+    ³           ³   ³               ³   FLTSnapshotsInSyncStreamHandler.m
+    ³           ³   ³               ³   FLTTransactionStreamHandler.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ÀÄÄÄcloud_firestore
+    ³           ³   ³               ³       ÃÄÄÄPrivate
+    ³           ³   ³               ³       ³       FirestorePigeonParser.h
+    ³           ³   ³               ³       ³       FLTDocumentSnapshotStreamHandler.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreExtension.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreReader.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreUtils.h
+    ³           ³   ³               ³       ³       FLTFirebaseFirestoreWriter.h
+    ³           ³   ³               ³       ³       FLTLoadBundleStreamHandler.h
+    ³           ³   ³               ³       ³       FLTQuerySnapshotStreamHandler.h
+    ³           ³   ³               ³       ³       FLTSnapshotsInSyncStreamHandler.h
+    ³           ³   ³               ³       ³       FLTTransactionStreamHandler.h
+    ³           ³   ³               ³       ³       
+    ³           ³   ³               ³       ÀÄÄÄPublic
+    ³           ³   ³               ³               CustomPigeonHeaderFirestore.h
+    ³           ³   ³               ³               FirestoreMessages.g.h
+    ³           ³   ³               ³               FLTFirebaseFirestorePlugin.h
+    ³           ³   ³               ³               
+    ³           ³   ³               ÀÄÄÄResources
+    ³           ³   ÃÄÄÄtest
+    ³           ³   ³       cloud_firestore_test.dart
+    ³           ³   ³       collection_reference_test.dart
+    ³           ³   ³       field_value_test.dart
+    ³           ³   ³       mock.dart
+    ³           ³   ³       query_test.dart
+    ³           ³   ³       test_firestore_message_codec.dart
+    ³           ³   ³       
+    ³           ³   ÀÄÄÄwindows
+    ³           ³       ³   cloud_firestore_plugin.cpp
+    ³           ³       ³   cloud_firestore_plugin.h
+    ³           ³       ³   cloud_firestore_plugin_c_api.cpp
+    ³           ³       ³   CMakeLists.txt
+    ³           ³       ³   firestore_codec.cpp
+    ³           ³       ³   firestore_codec.h
+    ³           ³       ³   messages.g.cpp
+    ³           ³       ³   messages.g.h
+    ³           ³       ³   plugin_version.h.in
+    ³           ³       ³   
+    ³           ³       ÃÄÄÄinclude
+    ³           ³       ³   ÀÄÄÄcloud_firestore
+    ³           ³       ³           cloud_firestore_plugin_c_api.h
+    ³           ³       ³           
+    ³           ³       ÀÄÄÄtest
+    ³           ³               cloud_firestore_plugin_test.cpp
+    ³           ³               
+    ³           ÃÄÄÄfirebase_auth
+    ³           ³   ³   CHANGELOG.md
+    ³           ³   ³   LICENSE
+    ³           ³   ³   pubspec.yaml
+    ³           ³   ³   README.md
+    ³           ³   ³   
+    ³           ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   build.gradle
+    ³           ³   ³   ³   gradle.properties
+    ³           ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   user-agent.gradle
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄgradle
+    ³           ³   ³   ³   ÀÄÄÄwrapper
+    ³           ³   ³   ³           gradle-wrapper.properties
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³       ÀÄÄÄmain
+    ³           ³   ³           ³   AndroidManifest.xml
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄjava
+    ³           ³   ³               ÀÄÄÄio
+    ³           ³   ³                   ÀÄÄÄflutter
+    ³           ³   ³                       ÀÄÄÄplugins
+    ³           ³   ³                           ÀÄÄÄfirebase
+    ³           ³   ³                               ÀÄÄÄauth
+    ³           ³   ³                                       AuthStateChannelStreamHandler.java
+    ³           ³   ³                                       Constants.java
+    ³           ³   ³                                       FlutterFirebaseAuthPlugin.java
+    ³           ³   ³                                       FlutterFirebaseAuthPluginException.java
+    ³           ³   ³                                       FlutterFirebaseAuthRegistrar.java
+    ³           ³   ³                                       FlutterFirebaseAuthUser.java
+    ³           ³   ³                                       FlutterFirebaseMultiFactor.java
+    ³           ³   ³                                       FlutterFirebaseTotpMultiFactor.java
+    ³           ³   ³                                       FlutterFirebaseTotpSecret.java
+    ³           ³   ³                                       GeneratedAndroidFirebaseAuth.java
+    ³           ³   ³                                       IdTokenChannelStreamHandler.java
+    ³           ³   ³                                       PhoneNumberVerificationStreamHandler.java
+    ³           ³   ³                                       PigeonParser.java
+    ³           ³   ³                                       
+    ³           ³   ÃÄÄÄexample
+    ³           ³   ³   ³   analysis_options.yaml
+    ³           ³   ³   ³   pubspec.yaml
+    ³           ³   ³   ³   README.md
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   gradle.properties
+    ³           ³   ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄapp
+    ³           ³   ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   ³   google-services.json
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÀÄÄÄsrc
+    ³           ³   ³   ³   ³       ÃÄÄÄdebug
+    ³           ³   ³   ³   ³       ³       AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³       
+    ³           ³   ³   ³   ³       ÃÄÄÄmain
+    ³           ³   ³   ³   ³       ³   ³   AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³   ³   
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄjava
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄkotlin
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ³               ÀÄÄÄfirebase
+    ³           ³   ³   ³   ³       ³   ³                   ÀÄÄÄauth
+    ³           ³   ³   ³   ³       ³   ³                       ÀÄÄÄexample
+    ³           ³   ³   ³   ³       ³   ³                               MainActivity.kt
+    ³           ³   ³   ³   ³       ³   ³                               
+    ³           ³   ³   ³   ³       ³   ÀÄÄÄres
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable-v21
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-hdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-mdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄvalues
+    ³           ³   ³   ³   ³       ³       ³       styles.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÀÄÄÄvalues-night
+    ³           ³   ³   ³   ³       ³               styles.xml
+    ³           ³   ³   ³   ³       ³               
+    ³           ³   ³   ³   ³       ÀÄÄÄprofile
+    ³           ³   ³   ³   ³               AndroidManifest.xml
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄgradle
+    ³           ³   ³   ³       ÀÄÄÄwrapper
+    ³           ³   ³   ³               gradle-wrapper.properties
+    ³           ³   ³   ³               
+    ³           ³   ³   ÃÄÄÄios
+    ³           ³   ³   ³   ³   firebase_app_id_file.json
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       AppFrameworkInfo.plist
+    ³           ³   ³   ³   ³       Debug.xcconfig
+    ³           ³   ³   ³   ³       Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.h
+    ³           ³   ³   ³   ³   ³   AppDelegate.m
+    ³           ³   ³   ³   ³   ³   AppDelegate.swift
+    ³           ³   ³   ³   ³   ³   GoogleService-Info.plist
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   main.m
+    ³           ³   ³   ³   ³   ³   Runner-Bridging-Header.h
+    ³           ³   ³   ³   ³   ³   Runner.entitlements
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÃÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³   ³       Contents.json
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-1024x1024@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-83.5x83.5@2x.png
+    ³           ³   ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄLaunchImage.imageset
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           LaunchImage.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@2x.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@3x.png
+    ³           ³   ³   ³   ³   ³           README.md
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÀÄÄÄBase.lproj
+    ³           ³   ³   ³   ³           LaunchScreen.storyboard
+    ³           ³   ³   ³   ³           Main.storyboard
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³       ³   WorkspaceSettings.xcsettings
+    ³           ³   ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³       ³   contents.xcworkspacedata
+    ³           ³   ³   ³       ³   
+    ³           ³   ³   ³       ÀÄÄÄxcshareddata
+    ³           ³   ³   ³           ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³           ³   WorkspaceSettings.xcsettings
+    ³           ³   ³   ³           ³   
+    ³           ³   ³   ³           ÀÄÄÄswiftpm
+    ³           ³   ³   ³               ÀÄÄÄconfiguration
+    ³           ³   ³   ÃÄÄÄlib
+    ³           ³   ³   ³       auth.dart
+    ³           ³   ³   ³       firebase_options.dart
+    ³           ³   ³   ³       main.dart
+    ³           ³   ³   ³       profile.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   ³   firebase_app_id_file.json
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       Flutter-Debug.xcconfig
+    ³           ³   ³   ³   ³       Flutter-Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.swift
+    ³           ³   ³   ³   ³   ³   DebugProfile.entitlements
+    ³           ³   ³   ³   ³   ³   GoogleService-Info.plist
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   MainFlutterWindow.swift
+    ³           ³   ³   ³   ³   ³   Release.entitlements
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³           app_icon_1024.png
+    ³           ³   ³   ³   ³   ³           app_icon_128.png
+    ³           ³   ³   ³   ³   ³           app_icon_16.png
+    ³           ³   ³   ³   ³   ³           app_icon_256.png
+    ³           ³   ³   ³   ³   ³           app_icon_32.png
+    ³           ³   ³   ³   ³   ³           app_icon_512.png
+    ³           ³   ³   ³   ³   ³           app_icon_64.png
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÃÄÄÄBase.lproj
+    ³           ³   ³   ³   ³   ³       MainMenu.xib
+    ³           ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ÀÄÄÄConfigs
+    ³           ³   ³   ³   ³           AppInfo.xcconfig
+    ³           ³   ³   ³   ³           Debug.xcconfig
+    ³           ³   ³   ³   ³           Release.xcconfig
+    ³           ³   ³   ³   ³           Warnings.xcconfig
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³           IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³       ³   contents.xcworkspacedata
+    ³           ³   ³   ³       ³   
+    ³           ³   ³   ³       ÀÄÄÄxcshareddata
+    ³           ³   ³   ³               IDEWorkspaceChecks.plist
+    ³           ³   ³   ³               WorkspaceSettings.xcsettings
+    ³           ³   ³   ³               
+    ³           ³   ³   ÃÄÄÄweb
+    ³           ³   ³   ³   ³   favicon.png
+    ³           ³   ³   ³   ³   index.html
+    ³           ³   ³   ³   ³   manifest.json
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÀÄÄÄicons
+    ³           ³   ³   ³           Icon-192.png
+    ³           ³   ³   ³           Icon-512.png
+    ³           ³   ³   ³           Icon-maskable-192.png
+    ³           ³   ³   ³           Icon-maskable-512.png
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄwindows
+    ³           ³   ³       ³   CMakeLists.txt
+    ³           ³   ³       ³   
+    ³           ³   ³       ÃÄÄÄflutter
+    ³           ³   ³       ³       CMakeLists.txt
+    ³           ³   ³       ³       
+    ³           ³   ³       ÀÄÄÄrunner
+    ³           ³   ³           ³   CMakeLists.txt
+    ³           ³   ³           ³   flutter_window.cpp
+    ³           ³   ³           ³   flutter_window.h
+    ³           ³   ³           ³   main.cpp
+    ³           ³   ³           ³   resource.h
+    ³           ³   ³           ³   runner.exe.manifest
+    ³           ³   ³           ³   Runner.rc
+    ³           ³   ³           ³   utils.cpp
+    ³           ³   ³           ³   utils.h
+    ³           ³   ³           ³   win32_window.cpp
+    ³           ³   ³           ³   win32_window.h
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄresources
+    ³           ³   ³                   app_icon.ico
+    ³           ³   ³                   
+    ³           ³   ÃÄÄÄios
+    ³           ³   ³   ³   firebase_auth.podspec
+    ³           ³   ³   ³   generated_firebase_sdk_version.txt
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄfirebase_auth
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄfirebase_auth
+    ³           ³   ³               ³   firebase_auth_messages.g.m
+    ³           ³   ³               ³   FLTAuthStateChannelStreamHandler.m
+    ³           ³   ³               ³   FLTFirebaseAuthPlugin.m
+    ³           ³   ³               ³   FLTIdTokenChannelStreamHandler.m
+    ³           ³   ³               ³   FLTPhoneNumberVerificationStreamHandler.m
+    ³           ³   ³               ³   PigeonParser.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ÃÄÄÄPrivate
+    ³           ³   ³               ³   ³       FLTAuthStateChannelStreamHandler.h
+    ³           ³   ³               ³   ³       FLTIdTokenChannelStreamHandler.h
+    ³           ³   ³               ³   ³       FLTPhoneNumberVerificationStreamHandler.h
+    ³           ³   ³               ³   ³       PigeonParser.h
+    ³           ³   ³               ³   ³       
+    ³           ³   ³               ³   ÀÄÄÄPublic
+    ³           ³   ³               ³           CustomPigeonHeader.h
+    ³           ³   ³               ³           firebase_auth_messages.g.h
+    ³           ³   ³               ³           FLTFirebaseAuthPlugin.h
+    ³           ³   ³               ³           
+    ³           ³   ³               ÀÄÄÄResources
+    ³           ³   ÃÄÄÄlib
+    ³           ³   ³   ³   firebase_auth.dart
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³           confirmation_result.dart
+    ³           ³   ³           firebase_auth.dart
+    ³           ³   ³           multi_factor.dart
+    ³           ³   ³           recaptcha_verifier.dart
+    ³           ³   ³           user.dart
+    ³           ³   ³           user_credential.dart
+    ³           ³   ³           
+    ³           ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   firebase_auth.podspec
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄfirebase_auth
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄfirebase_auth
+    ³           ³   ³               ³   firebase_auth_messages.g.m
+    ³           ³   ³               ³   FLTAuthStateChannelStreamHandler.m
+    ³           ³   ³               ³   FLTFirebaseAuthPlugin.m
+    ³           ³   ³               ³   FLTIdTokenChannelStreamHandler.m
+    ³           ³   ³               ³   FLTPhoneNumberVerificationStreamHandler.m
+    ³           ³   ³               ³   PigeonParser.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ÃÄÄÄPrivate
+    ³           ³   ³               ³   ³       FLTAuthStateChannelStreamHandler.h
+    ³           ³   ³               ³   ³       FLTIdTokenChannelStreamHandler.h
+    ³           ³   ³               ³   ³       FLTPhoneNumberVerificationStreamHandler.h
+    ³           ³   ³               ³   ³       PigeonParser.h
+    ³           ³   ³               ³   ³       
+    ³           ³   ³               ³   ÀÄÄÄPublic
+    ³           ³   ³               ³           CustomPigeonHeader.h
+    ³           ³   ³               ³           firebase_auth_messages.g.h
+    ³           ³   ³               ³           FLTFirebaseAuthPlugin.h
+    ³           ³   ³               ³           
+    ³           ³   ³               ÀÄÄÄResource
+    ³           ³   ÃÄÄÄtest
+    ³           ³   ³       firebase_auth_test.dart
+    ³           ³   ³       mock.dart
+    ³           ³   ³       user_test.dart
+    ³           ³   ³       
+    ³           ³   ÀÄÄÄwindows
+    ³           ³       ³   CMakeLists.txt
+    ³           ³       ³   firebase_auth_plugin.cpp
+    ³           ³       ³   firebase_auth_plugin.h
+    ³           ³       ³   firebase_auth_plugin_c_api.cpp
+    ³           ³       ³   messages.g.cpp
+    ³           ³       ³   messages.g.h
+    ³           ³       ³   plugin_version.h.in
+    ³           ³       ³   
+    ³           ³       ÃÄÄÄinclude
+    ³           ³       ³   ÀÄÄÄfirebase_auth
+    ³           ³       ³           firebase_auth_plugin_c_api.h
+    ³           ³       ³           
+    ³           ³       ÀÄÄÄtest
+    ³           ³               firebase_auth_plugin_test.cpp
+    ³           ³               
+    ³           ÃÄÄÄfirebase_core
+    ³           ³   ³   CHANGELOG.md
+    ³           ³   ³   LICENSE
+    ³           ³   ³   pubspec.yaml
+    ³           ³   ³   README.md
+    ³           ³   ³   
+    ³           ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   build.gradle
+    ³           ³   ³   ³   gradle.properties
+    ³           ³   ³   ³   local-config.gradle
+    ³           ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   user-agent.gradle
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄgradle
+    ³           ³   ³   ³   ÀÄÄÄwrapper
+    ³           ³   ³   ³           gradle-wrapper.properties
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³       ÀÄÄÄmain
+    ³           ³   ³           ³   AndroidManifest.xml
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄjava
+    ³           ³   ³               ÀÄÄÄio
+    ³           ³   ³                   ÀÄÄÄflutter
+    ³           ³   ³                       ÀÄÄÄplugins
+    ³           ³   ³                           ÀÄÄÄfirebase
+    ³           ³   ³                               ÀÄÄÄcore
+    ³           ³   ³                                       FlutterFirebaseCorePlugin.java
+    ³           ³   ³                                       FlutterFirebaseCoreRegistrar.java
+    ³           ³   ³                                       FlutterFirebasePlugin.java
+    ³           ³   ³                                       FlutterFirebasePluginRegistry.java
+    ³           ³   ³                                       GeneratedAndroidFirebaseCore.java
+    ³           ³   ³                                       
+    ³           ³   ÃÄÄÄexample
+    ³           ³   ³   ³   analysis_options.yaml
+    ³           ³   ³   ³   pubspec.yaml
+    ³           ³   ³   ³   README.md
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄandroid
+    ³           ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   gradle.properties
+    ³           ³   ³   ³   ³   settings.gradle
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄapp
+    ³           ³   ³   ³   ³   ³   build.gradle
+    ³           ³   ³   ³   ³   ³   google-services.json
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÀÄÄÄsrc
+    ³           ³   ³   ³   ³       ÃÄÄÄdebug
+    ³           ³   ³   ³   ³       ³       AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³       
+    ³           ³   ³   ³   ³       ÃÄÄÄmain
+    ³           ³   ³   ³   ³       ³   ³   AndroidManifest.xml
+    ³           ³   ³   ³   ³       ³   ³   
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄjava
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ÃÄÄÄkotlin
+    ³           ³   ³   ³   ³       ³   ³   ÀÄÄÄio
+    ³           ³   ³   ³   ³       ³   ³       ÀÄÄÄflutter
+    ³           ³   ³   ³   ³       ³   ³           ÀÄÄÄplugins
+    ³           ³   ³   ³   ³       ³   ³               ÀÄÄÄfirebasecoreexample
+    ³           ³   ³   ³   ³       ³   ³                       MainActivity.kt
+    ³           ³   ³   ³   ³       ³   ³                       
+    ³           ³   ³   ³   ³       ³   ÀÄÄÄres
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄdrawable-v21
+    ³           ³   ³   ³   ³       ³       ³       launch_background.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-hdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-mdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄmipmap-xxxhdpi
+    ³           ³   ³   ³   ³       ³       ³       ic_launcher.png
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÃÄÄÄvalues
+    ³           ³   ³   ³   ³       ³       ³       styles.xml
+    ³           ³   ³   ³   ³       ³       ³       
+    ³           ³   ³   ³   ³       ³       ÀÄÄÄvalues-night
+    ³           ³   ³   ³   ³       ³               styles.xml
+    ³           ³   ³   ³   ³       ³               
+    ³           ³   ³   ³   ³       ÀÄÄÄprofile
+    ³           ³   ³   ³   ³               AndroidManifest.xml
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄgradle
+    ³           ³   ³   ³       ÀÄÄÄwrapper
+    ³           ³   ³   ³               gradle-wrapper.properties
+    ³           ³   ³   ³               
+    ³           ³   ³   ÃÄÄÄios
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       AppFrameworkInfo.plist
+    ³           ³   ³   ³   ³       Debug.xcconfig
+    ³           ³   ³   ³   ³       Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.h
+    ³           ³   ³   ³   ³   ³   AppDelegate.m
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   main.m
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÃÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³   ³       Contents.json
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-1024x1024@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-20x20@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-29x29@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-40x40@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-60x60@3x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@1x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-76x76@2x.png
+    ³           ³   ³   ³   ³   ³   ³       Icon-App-83.5x83.5@2x.png
+    ³           ³   ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄLaunchImage.imageset
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           LaunchImage.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@2x.png
+    ³           ³   ³   ³   ³   ³           LaunchImage@3x.png
+    ³           ³   ³   ³   ³   ³           README.md
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÀÄÄÄBase.lproj
+    ³           ³   ³   ³   ³           LaunchScreen.storyboard
+    ³           ³   ³   ³   ³           Main.storyboard
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³       ³   contents.xcworkspacedata
+    ³           ³   ³   ³       ³   
+    ³           ³   ³   ³       ÀÄÄÄxcshareddata
+    ³           ³   ³   ³           ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³           ³   
+    ³           ³   ³   ³           ÀÄÄÄswiftpm
+    ³           ³   ³   ³               ÀÄÄÄconfiguration
+    ³           ³   ³   ÃÄÄÄlib
+    ³           ³   ³   ³       firebase_options.dart
+    ³           ³   ³   ³       main.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   ³   Podfile
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÃÄÄÄFlutter
+    ³           ³   ³   ³   ³       Flutter-Debug.xcconfig
+    ³           ³   ³   ³   ³       Flutter-Release.xcconfig
+    ³           ³   ³   ³   ³       
+    ³           ³   ³   ³   ÃÄÄÄRunner
+    ³           ³   ³   ³   ³   ³   AppDelegate.swift
+    ³           ³   ³   ³   ³   ³   DebugProfile.entitlements
+    ³           ³   ³   ³   ³   ³   Info.plist
+    ³           ³   ³   ³   ³   ³   MainFlutterWindow.swift
+    ³           ³   ³   ³   ³   ³   Release.entitlements
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄAssets.xcassets
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄAppIcon.appiconset
+    ³           ³   ³   ³   ³   ³           app_icon_1024.png
+    ³           ³   ³   ³   ³   ³           app_icon_128.png
+    ³           ³   ³   ³   ³   ³           app_icon_16.png
+    ³           ³   ³   ³   ³   ³           app_icon_256.png
+    ³           ³   ³   ³   ³   ³           app_icon_32.png
+    ³           ³   ³   ³   ³   ³           app_icon_512.png
+    ³           ³   ³   ³   ³   ³           app_icon_64.png
+    ³           ³   ³   ³   ³   ³           Contents.json
+    ³           ³   ³   ³   ³   ³           
+    ³           ³   ³   ³   ³   ÃÄÄÄBase.lproj
+    ³           ³   ³   ³   ³   ³       MainMenu.xib
+    ³           ³   ³   ³   ³   ³       
+    ³           ³   ³   ³   ³   ÀÄÄÄConfigs
+    ³           ³   ³   ³   ³           AppInfo.xcconfig
+    ³           ³   ³   ³   ³           Debug.xcconfig
+    ³           ³   ³   ³   ³           Release.xcconfig
+    ³           ³   ³   ³   ³           Warnings.xcconfig
+    ³           ³   ³   ³   ³           
+    ³           ³   ³   ³   ÃÄÄÄRunner.xcodeproj
+    ³           ³   ³   ³   ³   ³   project.pbxproj
+    ³           ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ÃÄÄÄproject.xcworkspace
+    ³           ³   ³   ³   ³   ³   ³   contents.xcworkspacedata
+    ³           ³   ³   ³   ³   ³   ³   
+    ³           ³   ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³   ³       ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³   ³   ³       ³   
+    ³           ³   ³   ³   ³   ³       ÀÄÄÄswiftpm
+    ³           ³   ³   ³   ³   ³           ÀÄÄÄconfiguration
+    ³           ³   ³   ³   ³   ÀÄÄÄxcshareddata
+    ³           ³   ³   ³   ³       ÀÄÄÄxcschemes
+    ³           ³   ³   ³   ³               Runner.xcscheme
+    ³           ³   ³   ³   ³               
+    ³           ³   ³   ³   ÀÄÄÄRunner.xcworkspace
+    ³           ³   ³   ³       ³   contents.xcworkspacedata
+    ³           ³   ³   ³       ³   
+    ³           ³   ³   ³       ÀÄÄÄxcshareddata
+    ³           ³   ³   ³           ³   IDEWorkspaceChecks.plist
+    ³           ³   ³   ³           ³   WorkspaceSettings.xcsettings
+    ³           ³   ³   ³           ³   
+    ³           ³   ³   ³           ÀÄÄÄswiftpm
+    ³           ³   ³   ³               ÀÄÄÄconfiguration
+    ³           ³   ³   ÃÄÄÄweb
+    ³           ³   ³   ³   ³   favicon.png
+    ³           ³   ³   ³   ³   index.html
+    ³           ³   ³   ³   ³   manifest.json
+    ³           ³   ³   ³   ³   
+    ³           ³   ³   ³   ÀÄÄÄicons
+    ³           ³   ³   ³           Icon-192.png
+    ³           ³   ³   ³           Icon-512.png
+    ³           ³   ³   ³           Icon-maskable-192.png
+    ³           ³   ³   ³           Icon-maskable-512.png
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄwindows
+    ³           ³   ³       ³   CMakeLists.txt
+    ³           ³   ³       ³   
+    ³           ³   ³       ÃÄÄÄflutter
+    ³           ³   ³       ³       CMakeLists.txt
+    ³           ³   ³       ³       
+    ³           ³   ³       ÀÄÄÄrunner
+    ³           ³   ³           ³   CMakeLists.txt
+    ³           ³   ³           ³   flutter_window.cpp
+    ³           ³   ³           ³   flutter_window.h
+    ³           ³   ³           ³   main.cpp
+    ³           ³   ³           ³   resource.h
+    ³           ³   ³           ³   runner.exe.manifest
+    ³           ³   ³           ³   Runner.rc
+    ³           ³   ³           ³   utils.cpp
+    ³           ³   ³           ³   utils.h
+    ³           ³   ³           ³   win32_window.cpp
+    ³           ³   ³           ³   win32_window.h
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄresources
+    ³           ³   ³                   app_icon.ico
+    ³           ³   ³                   
+    ³           ³   ÃÄÄÄios
+    ³           ³   ³   ³   firebase_core.podspec
+    ³           ³   ³   ³   firebase_sdk_version.rb
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄfirebase_core
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄfirebase_core
+    ³           ³   ³               ³   dummy.m
+    ³           ³   ³               ³   FLTFirebaseCorePlugin.m
+    ³           ³   ³               ³   FLTFirebasePlugin.m
+    ³           ³   ³               ³   FLTFirebasePluginRegistry.m
+    ³           ³   ³               ³   messages.g.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ÀÄÄÄfirebase_core
+    ³           ³   ³               ³           dummy.h
+    ³           ³   ³               ³           FLTFirebaseCorePlugin.h
+    ³           ³   ³               ³           FLTFirebasePlugin.h
+    ³           ³   ³               ³           FLTFirebasePluginRegistry.h
+    ³           ³   ³               ³           messages.g.h
+    ³           ³   ³               ³           
+    ³           ³   ³               ÀÄÄÄResources
+    ³           ³   ÃÄÄÄlib
+    ³           ³   ³   ³   firebase_core.dart
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³           firebase.dart
+    ³           ³   ³           firebase_app.dart
+    ³           ³   ³           port_mapping.dart
+    ³           ³   ³           
+    ³           ³   ÃÄÄÄmacos
+    ³           ³   ³   ³   firebase_core.podspec
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄfirebase_core
+    ³           ³   ³       ³   Package.swift
+    ³           ³   ³       ³   
+    ³           ³   ³       ÀÄÄÄSources
+    ³           ³   ³           ÀÄÄÄfirebase_core
+    ³           ³   ³               ³   dummy.m
+    ³           ³   ³               ³   FLTFirebaseCorePlugin.m
+    ³           ³   ³               ³   FLTFirebasePlugin.m
+    ³           ³   ³               ³   FLTFirebasePluginRegistry.m
+    ³           ³   ³               ³   messages.g.m
+    ³           ³   ³               ³   
+    ³           ³   ³               ÃÄÄÄinclude
+    ³           ³   ³               ³   ³   dummy.h
+    ³           ³   ³               ³   ³   
+    ³           ³   ³               ³   ÀÄÄÄfirebase_core
+    ³           ³   ³               ³           FLTFirebaseCorePlugin.h
+    ³           ³   ³               ³           FLTFirebasePlugin.h
+    ³           ³   ³               ³           FLTFirebasePluginRegistry.h
+    ³           ³   ³               ³           messages.g.h
+    ³           ³   ³               ³           
+    ³           ³   ³               ÀÄÄÄResources
+    ³           ³   ÃÄÄÄtest
+    ³           ³   ³       firebase_core_test.dart
+    ³           ³   ³       
+    ³           ³   ÀÄÄÄwindows
+    ³           ³       ³   CMakeLists.txt
+    ³           ³       ³   firebase_core_plugin.cpp
+    ³           ³       ³   firebase_core_plugin.h
+    ³           ³       ³   firebase_core_plugin_c_api.cpp
+    ³           ³       ³   messages.g.cpp
+    ³           ³       ³   messages.g.h
+    ³           ³       ³   plugin_version.h.in
+    ³           ³       ³   
+    ³           ³       ÀÄÄÄinclude
+    ³           ³           ÀÄÄÄfirebase_core
+    ³           ³                   firebase_core_plugin_c_api.h
+    ³           ³                   
+    ³           ÃÄÄÄpath_provider_windows
+    ³           ³   ³   AUTHORS
+    ³           ³   ³   CHANGELOG.md
+    ³           ³   ³   LICENSE
+    ³           ³   ³   pubspec.yaml
+    ³           ³   ³   README.md
+    ³           ³   ³   
+    ³           ³   ÃÄÄÄexample
+    ³           ³   ³   ³   pubspec.yaml
+    ³           ³   ³   ³   README.md
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄintegration_test
+    ³           ³   ³   ³       path_provider_test.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄlib
+    ³           ³   ³   ³       main.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄtest_driver
+    ³           ³   ³   ³       integration_test.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÀÄÄÄwindows
+    ³           ³   ³       ³   CMakeLists.txt
+    ³           ³   ³       ³   
+    ³           ³   ³       ÃÄÄÄflutter
+    ³           ³   ³       ³       CMakeLists.txt
+    ³           ³   ³       ³       generated_plugins.cmake
+    ³           ³   ³       ³       
+    ³           ³   ³       ÀÄÄÄrunner
+    ³           ³   ³           ³   CMakeLists.txt
+    ³           ³   ³           ³   flutter_window.cpp
+    ³           ³   ³           ³   flutter_window.h
+    ³           ³   ³           ³   main.cpp
+    ³           ³   ³           ³   resource.h
+    ³           ³   ³           ³   runner.exe.manifest
+    ³           ³   ³           ³   Runner.rc
+    ³           ³   ³           ³   run_loop.cpp
+    ³           ³   ³           ³   run_loop.h
+    ³           ³   ³           ³   utils.cpp
+    ³           ³   ³           ³   utils.h
+    ³           ³   ³           ³   win32_window.cpp
+    ³           ³   ³           ³   win32_window.h
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄresources
+    ³           ³   ³                   app_icon.ico
+    ³           ³   ³                   
+    ³           ³   ÃÄÄÄlib
+    ³           ³   ³   ³   path_provider_windows.dart
+    ³           ³   ³   ³   
+    ³           ³   ³   ÀÄÄÄsrc
+    ³           ³   ³           folders.dart
+    ³           ³   ³           folders_stub.dart
+    ³           ³   ³           guid.dart
+    ³           ³   ³           path_provider_windows_real.dart
+    ³           ³   ³           path_provider_windows_stub.dart
+    ³           ³   ³           win32_wrappers.dart
+    ³           ³   ³           
+    ³           ³   ÀÄÄÄtest
+    ³           ³           guid_test.dart
+    ³           ³           path_provider_windows_test.dart
+    ³           ³           
+    ³           ÃÄÄÄpermission_handler_windows
+    ³           ³   ³   AUTHORS
+    ³           ³   ³   CHANGELOG.md
+    ³           ³   ³   LICENSE
+    ³           ³   ³   pubspec.yaml
+    ³           ³   ³   README.md
+    ³           ³   ³   
+    ³           ³   ÃÄÄÄexample
+    ³           ³   ³   ³   pubspec.yaml
+    ³           ³   ³   ³   README.md
+    ³           ³   ³   ³   
+    ³           ³   ³   ÃÄÄÄlib
+    ³           ³   ³   ³       main.dart
+    ³           ³   ³   ³       
+    ³           ³   ³   ÃÄÄÄres
+    ³           ³   ³   ³   ÀÄÄÄimages
+    ³           ³   ³   ³           baseflow_logo_def_light-02.png
+    ³           ³   ³   ³           poweredByBaseflowLogoLight.png
+    ³           ³   ³   ³           poweredByBaseflowLogoLight@2x.png
+    ³           ³   ³   ³           poweredByBaseflowLogoLight@3x.png
+    ³           ³   ³   ³           
+    ³           ³   ³   ÀÄÄÄwindows
+    ³           ³   ³       ³   CMakeLists.txt
+    ³           ³   ³       ³   
+    ³           ³   ³       ÃÄÄÄflutter
+    ³           ³   ³       ³       CMakeLists.txt
+    ³           ³   ³       ³       generated_plugins.cmake
+    ³           ³   ³       ³       generated_plugin_registrant.cc
+    ³           ³   ³       ³       generated_plugin_registrant.h
+    ³           ³   ³       ³       
+    ³           ³   ³       ÀÄÄÄrunner
+    ³           ³   ³           ³   CMakeLists.txt
+    ³           ³   ³           ³   flutter_window.cpp
+    ³           ³   ³           ³   flutter_window.h
+    ³           ³   ³           ³   main.cpp
+    ³           ³   ³           ³   resource.h
+    ³           ³   ³           ³   runner.exe.manifest
+    ³           ³   ³           ³   Runner.rc
+    ³           ³   ³           ³   utils.cpp
+    ³           ³   ³           ³   utils.h
+    ³           ³   ³           ³   win32_window.cpp
+    ³           ³   ³           ³   win32_window.h
+    ³           ³   ³           ³   
+    ³           ³   ³           ÀÄÄÄresources
+    ³           ³   ³                   app_icon.ico
+    ³           ³   ³                   
+    ³           ³   ÀÄÄÄwindows
+    ³           ³       ³   CMakeLists.txt
+    ³           ³       ³   permission_constants.h
+    ³           ³       ³   permission_handler_windows_plugin.cpp
+    ³           ³       ³   
+    ³           ³       ÀÄÄÄinclude
+    ³           ³           ÀÄÄÄpermission_handler_windows
+    ³           ³                   permission_handler_windows_plugin.h
+    ³           ³                   
+    ³           ÀÄÄÄshared_preferences_windows
+    ³               ³   AUTHORS
+    ³               ³   CHANGELOG.md
+    ³               ³   LICENSE
+    ³               ³   pubspec.yaml
+    ³               ³   README.md
+    ³               ³   
+    ³               ÃÄÄÄexample
+    ³               ³   ³   AUTHORS
+    ³               ³   ³   LICENSE
+    ³               ³   ³   pubspec.yaml
+    ³               ³   ³   README.md
+    ³               ³   ³   
+    ³               ³   ÃÄÄÄintegration_test
+    ³               ³   ³       shared_preferences_test.dart
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄlib
+    ³               ³   ³       main.dart
+    ³               ³   ³       
+    ³               ³   ÃÄÄÄtest_driver
+    ³               ³   ³       integration_test.dart
+    ³               ³   ³       
+    ³               ³   ÀÄÄÄwindows
+    ³               ³       ³   CMakeLists.txt
+    ³               ³       ³   
+    ³               ³       ÃÄÄÄflutter
+    ³               ³       ³       CMakeLists.txt
+    ³               ³       ³       generated_plugins.cmake
+    ³               ³       ³       
+    ³               ³       ÀÄÄÄrunner
+    ³               ³           ³   CMakeLists.txt
+    ³               ³           ³   flutter_window.cpp
+    ³               ³           ³   flutter_window.h
+    ³               ³           ³   main.cpp
+    ³               ³           ³   resource.h
+    ³               ³           ³   runner.exe.manifest
+    ³               ³           ³   Runner.rc
+    ³               ³           ³   run_loop.cpp
+    ³               ³           ³   run_loop.h
+    ³               ³           ³   utils.cpp
+    ³               ³           ³   utils.h
+    ³               ³           ³   win32_window.cpp
+    ³               ³           ³   win32_window.h
+    ³               ³           ³   
+    ³               ³           ÀÄÄÄresources
+    ³               ³                   app_icon.ico
+    ³               ³                   
+    ³               ÃÄÄÄlib
+    ³               ³       shared_preferences_windows.dart
+    ³               ³       
+    ³               ÀÄÄÄtest
+    ³                       fake_path_provider_windows.dart
+    ³                       legacy_shared_preferences_windows_test.dart
+    ³                       shared_preferences_windows_async_test.dart
+    ³                       
+    ÀÄÄÄrunner
+        ³   CMakeLists.txt
+        ³   flutter_window.cpp
+        ³   flutter_window.h
+        ³   main.cpp
+        ³   resource.h
+        ³   runner.exe.manifest
+        ³   Runner.rc
+        ³   utils.cpp
+        ³   utils.h
+        ³   win32_window.cpp
+        ³   win32_window.h
+        ³   
+        ÀÄÄÄresources
+                app_icon.ico
+                
